@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no">
+  <title>叶奎靖 · 网络运维 / IT 技术支持</title>
+  <meta name="description" content="叶奎靖的个人求职简历网站：计算机网络技术专业在读，求职方向为网络运维与 IT 技术支持，包含个人简介、简历、专长爱好、风采展示与雇主注册。">
+  <meta name="author" content="叶奎靖">
+  <meta name="theme-color" content="#f3f1eb" data-theme-color>
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="叶奎靖 · 网络运维 / IT 技术支持">
+  <meta property="og:description" content="叶奎靖的个人求职简历网站：计算机网络技术专业在读，求职方向为网络运维与 IT 技术支持，包含个人简介、简历、专长爱好、风采展示与雇主注册。">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    /* 在首屏绘制前应用主题，避免深色模式用户看到白色闪屏 */
+    (function () {
+      try {
+        var saved = localStorage.getItem('ykj-theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+      } catch (error) { /* 隐私模式禁用存储时忽略 */ }
+    })();
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+
+  <header class="site-header" data-header>
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="叶奎靖 · 返回首页">
+      <span class="brand__mark" aria-hidden="true">叶</span>
+      <span class="brand__text">
+        <strong>叶奎靖</strong>
+        <small>YE KUIJING</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="主导航" data-nav>
+      <ul class="nav__list">
+        
+        <li>
+          <a class="nav__link is-active" href="index.html" aria-current="page">首页</a>
+        </li>
+        
+        <li>
+          <a class="nav__link" href="resume.html">个人简历</a>
+        </li>
+        
+        <li>
+          <a class="nav__link" href="specialty.html">专长与爱好</a>
+        </li>
+        
+        <li>
+          <a class="nav__link" href="gallery.html">风采展示</a>
+        </li>
+        
+        <li>
+          <a class="nav__link" href="register.html">雇主注册</a>
+        </li>
+        
+      </ul>
+      <a class="btn btn--primary btn--sm nav__cta" href="register.html">留下联系方式 <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <div class="header__tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到深色模式" title="切换深色 / 浅色模式">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.1"></circle>
+          <path d="M12 2.4v2.1M12 19.5v2.1M2.4 12h2.1M19.5 12h2.1M5.2 5.2l1.5 1.5M17.3 17.3l1.5 1.5M18.8 5.2l-1.5 1.5M6.7 17.3l-1.5 1.5" stroke-linecap="round"></path>
+        </svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
+          <path d="M20.2 14.8A8.6 8.6 0 0 1 9.2 3.8a8.6 8.6 0 1 0 11 11Z" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+
+      <button class="icon-btn menu-btn" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="打开导航菜单">
+        <span class="menu-btn__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-scrim" data-nav-scrim hidden></div>
+
+  <main id="main" tabindex="-1">
+<section class="hero" id="top">
+  <div class="hero__decor" aria-hidden="true">
+    <span class="hero__grid"></span>
+    <span class="hero__glow"></span>
+    <span class="hero__coord">23.1291° N / 113.2644° E</span>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="hero__status" data-reveal>
+        <span class="pulse-dot" aria-hidden="true"></span>
+        2028 届 · 可实习
+        <span class="hero__status-sep" aria-hidden="true">/</span>
+        中国 · 广州（天河）
+      </p>
+
+      <h1 class="hero__title">
+        <span class="hero__line" data-reveal style="--i: 0">让每一台设备，</span>
+        <span class="hero__line" data-reveal style="--i: 1">都<span class="mark">稳定在线</span>。</span>
+      </h1>
+
+      <p class="hero__lede" data-reveal style="--i: 2">
+        我是<strong>叶奎靖</strong>，计算机网络技术专业在读。配交换机、装系统、修硬件，
+        也习惯把每一次故障，整理成别人看得懂的记录。
+      </p>
+
+      <div class="hero__actions" data-reveal style="--i: 3">
+        <a class="btn btn--primary" href="resume.html">
+          查看个人简历
+          <span class="btn__icon" aria-hidden="true">→</span>
+        </a>
+        <a class="btn btn--ghost" href="specialty.html">了解我的专长</a>
+      </div>
+
+      <dl class="hero__meta" data-reveal style="--i: 4">
+        <div>
+          <dt>求职方向</dt>
+          <dd>网络运维 / IT 支持</dd>
+        </div>
+        <div>
+          <dt>邮箱</dt>
+          <dd><a href="mailto:1784012564@qq.com">1784012564@qq.com</a></dd>
+        </div>
+        <div>
+          <dt>状态</dt>
+          <dd>可实习，每周 4–5 天</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero__visual" data-reveal style="--i: 2">
+      <div class="terminal" role="img" aria-label="终端演示：whoami 输出为叶奎靖，网络运维与 IT 技术支持；年龄 20 岁，广州，2028 届，可实习；技能为网络配置、系统维护、硬件诊断。">
+        <div class="terminal__bar">
+          <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="terminal__title">yekuijing@support: ~</span>
+        </div>
+        <pre class="terminal__body" aria-hidden="true"><code><span class="t-comment"># 先打个招呼</span>
+<span class="t-prompt">$</span> whoami
+<span class="t-out">叶奎靖 / 网络运维 · IT 技术支持</span>
+<span class="t-prompt">$</span> uptime
+<span class="t-out">20 岁 · 广州 · 2028 届 · 可实习</span>
+<span class="t-prompt">$</span> skills --top 3
+<span class="t-out">网络配置 · 系统维护 · 硬件诊断</span>
+<span class="t-prompt">$</span> contact
+<span class="t-out">1784012564@qq.com</span>
+<span class="t-prompt">$</span> <span class="t-cursor"></span></code></pre>
+        <p class="terminal__foot"><span class="terminal__signal" aria-hidden="true"></span>连接正常 · 0 packet loss</p>
+      </div>
+
+      <!--
+        本人照片（占位）：先用「叶」字代替。替换真实照片时，
+        把下面的 .hero-photo__media 内容换成：
+        <img src="assets/images/profile.jpg" alt="叶奎靖本人照片" width="900" height="1200">
+        并把 figure 的 aria-label 改为「叶奎靖本人照片」。
+      -->
+      <figure class="hero-photo" role="img" aria-label="叶奎靖的个人照片（当前为叶字占位）">
+        <div class="hero-photo__media">
+          <span class="hero-photo__initial" aria-hidden="true">叶</span>
+        </div>
+      </figure>
+
+      <figure class="id-card">
+        <div class="id-card__head">
+          <span>INTERN / IT OPS</span>
+          <span>NO. 2025-046</span>
+        </div>
+        <div class="id-card__body">
+          <span class="id-card__monogram" aria-hidden="true">叶</span>
+          <div class="id-card__info">
+            <strong>叶奎靖</strong>
+            <span>网络运维 / IT 技术支持</span>
+          </div>
+        </div>
+        <div class="id-card__meta">
+          <span>广州 · 天河</span>
+          <span>2028 届</span>
+        </div>
+        <figcaption class="sr-only">个人工牌示意</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <p class="hero__scroll" aria-hidden="true"><span>SCROLL</span><i></i></p>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <div class="ticker__group">
+      <span>TCP/IP</span><span class="ticker__star">✳</span><span>VLAN</span><span class="ticker__star">✳</span><span>TRUNK</span><span class="ticker__star">✳</span><span>STATIC ROUTING</span><span class="ticker__star">✳</span><span>NAT</span><span class="ticker__star">✳</span><span>DNS / DHCP</span><span class="ticker__star">✳</span><span>WINDOWS SERVER</span><span class="ticker__star">✳</span><span>LINUX</span><span class="ticker__star">✳</span><span>ENSP</span><span class="ticker__star">✳</span><span>PACKET TRACER</span><span class="ticker__star">✳</span><span>HARDWARE</span><span class="ticker__star">✳</span><span>TICKETS</span><span class="ticker__star">✳</span>
+    </div>
+    <div class="ticker__group">
+      <span>TCP/IP</span><span class="ticker__star">✳</span><span>VLAN</span><span class="ticker__star">✳</span><span>TRUNK</span><span class="ticker__star">✳</span><span>STATIC ROUTING</span><span class="ticker__star">✳</span><span>NAT</span><span class="ticker__star">✳</span><span>DNS / DHCP</span><span class="ticker__star">✳</span><span>WINDOWS SERVER</span><span class="ticker__star">✳</span><span>LINUX</span><span class="ticker__star">✳</span><span>ENSP</span><span class="ticker__star">✳</span><span>PACKET TRACER</span><span class="ticker__star">✳</span><span>HARDWARE</span><span class="ticker__star">✳</span><span>TICKETS</span><span class="ticker__star">✳</span>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="about">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="section-head__index">01</span>
+      <h2 class="section-head__title">关于我</h2>
+      <p class="section-head__desc">一个把「修好」当成基本要求，把「记录清楚」当成习惯的运维学生。</p>
+    </header>
+
+    <div class="about">
+      <div class="about__body">
+        <p class="about__lead" data-reveal>电脑坏了、网络断了、投影不亮了——这些「小问题」，对正在工作的人来说都是大事。</p>
+
+        <p data-reveal>我目前在广东工贸职业技术学院读计算机网络技术，专业排名 5/46。课堂之外，我在两个场景里做事：一个是联想服务中心的售后工位，日均处理 15 单；一个是学校信息技术中心，按周巡检机房和教室里的多媒体设备。</p>
+
+        <p data-reveal>我习惯先复现问题，再动手。能定位到交换机端口，就不靠重启碰运气；能写成操作说明，就不只留在聊天记录里。</p>
+
+        <p data-reveal>接下来两年，我的目标很明确：在网络运维 / IT 支持的岗位上，把网络、系统、硬件三条线都做扎实——先能独立处理常见故障，再逐步参与到机房与网络改造的完整流程中。</p>
+
+        <div class="about__edu" data-reveal>
+          <h3 class="subhead">教育背景</h3>
+          
+          <div class="edu-item">
+            <div class="edu-item__head">
+              <strong>广东工贸职业技术学院（天河校区）</strong>
+              <span class="mono">2025.09 — 2028.06</span>
+            </div>
+            <p class="edu-item__major">计算机网络技术 · 大专 · GPA 3.8 / 4.0 · 专业排名 05 / 46</p>
+            <p class="edu-item__courses">主修：计算机网络基础、网络设备配置与管理、Linux 操作系统、Windows Server 配置、数据库应用、网络安全基础</p>
+          </div>
+          
+          <a class="link-arrow" href="resume.html">查看完整教育背景与成绩 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <aside class="about__side">
+        <dl class="facts" data-reveal>
+          
+          <div class="facts__row">
+            <dt>现居</dt>
+            <dd>广州 · 天河</dd>
+          </div>
+          
+          <div class="facts__row">
+            <dt>学历</dt>
+            <dd>广东工贸职业技术学院 · 大专在读</dd>
+          </div>
+          
+          <div class="facts__row">
+            <dt>求职意向</dt>
+            <dd>网络运维 / IT 技术支持</dd>
+          </div>
+          
+          <div class="facts__row">
+            <dt>状态</dt>
+            <dd>可实习，每周 4–5 天</dd>
+          </div>
+          
+        </dl>
+
+        <div class="now-card" data-reveal>
+          <p class="now-card__label">NOW</p>
+          <h3>最近在做</h3>
+          <ul>
+            <li>每周机房与教室设备巡检</li>
+            <li>整理巡检表与常见故障处理说明</li>
+            <li>在虚拟机里练习 Windows Server / Linux</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div class="stats" data-reveal>
+      
+      <div class="stat">
+        <p class="stat__value">15<span class="stat__suffix">单/日</span></p>
+        <p class="stat__label">平均售后工单处理量</p>
+      </div>
+      
+      <div class="stat">
+        <p class="stat__value">2<span class="stat__suffix">段</span></p>
+        <p class="stat__label">运维相关实习经历</p>
+      </div>
+      
+      <div class="stat">
+        <p class="stat__value">4<span class="stat__suffix">张</span></p>
+        <p class="stat__label">技能证书</p>
+      </div>
+      
+      <div class="stat">
+        <p class="stat__value">5<span class="stat__suffix">/46</span></p>
+        <p class="stat__label">专业排名</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" id="work">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="section-head__index">02</span>
+      <h2 class="section-head__title">在做什么</h2>
+      <p class="section-head__desc">从机房到售后工位，做的都是同一件事：让设备正常，让问题有记录。</p>
+    </header>
+
+    <div class="projects">
+      
+      
+      <article class="project" data-reveal>
+        <a class="project__media" href="resume.html#projects" tabindex="-1" aria-hidden="true">
+          <img src="assets/images/project-inspection.svg" alt="" width="1200" height="900" loading="lazy">
+        </a>
+        <div class="project__body">
+          <p class="project__meta"><span>校内实习 · 信息技术中心</span><span class="mono">2026.03 — 至今</span></p>
+          <h3 class="project__title"><a href="resume.html#projects">校园设备巡检与台账</a></h3>
+          <p class="project__desc">按周巡检机房与教室的投影、白板、广播设备，登记每一项运行状态与故障现象，跟踪处理进度并更新台账；考试、会议、直播前提前联调并现场值守。</p>
+          <ul class="tags">
+            <li>设备巡检</li><li>故障台账</li><li>活动保障</li>
+          </ul>
+          <p class="project__result"><span aria-hidden="true">↳ </span>巡检记录可追溯，重复故障处理更快</p>
+        </div>
+      </article>
+      
+      
+      
+      <article class="project" data-reveal>
+        <a class="project__media" href="resume.html#projects" tabindex="-1" aria-hidden="true">
+          <img src="assets/images/project-network.svg" alt="" width="1200" height="900" loading="lazy">
+        </a>
+        <div class="project__body">
+          <p class="project__meta"><span>课程实训 · 独立完成</span><span class="mono">2025.10 — 2025.12</span></p>
+          <h3 class="project__title"><a href="resume.html#projects">中小型局域网组网实训</a></h3>
+          <p class="project__desc">用华为 eNSP 与 Cisco Packet Tracer 完成 VLAN 划分、Trunk、静态路由、NAT 与 DNS / DHCP 配置，逐项验证连通性，并整理配置与排错文档。</p>
+          <ul class="tags">
+            <li>VLAN</li><li>静态路由</li><li>NAT</li><li>eNSP</li>
+          </ul>
+          <p class="project__result"><span aria-hidden="true">↳ </span>独立完成 3 套组网方案与配置文档</p>
+        </div>
+      </article>
+      
+      
+      
+      <article class="project" data-reveal>
+        <a class="project__media" href="resume.html#projects" tabindex="-1" aria-hidden="true">
+          <img src="assets/images/project-repair.svg" alt="" width="1200" height="900" loading="lazy">
+        </a>
+        <div class="project__body">
+          <p class="project__meta"><span>实习 · 联想服务中心</span><span class="mono">2023.07 — 2025.09</span></p>
+          <h3 class="project__title"><a href="resume.html#projects">售后故障诊断与系统维护</a></h3>
+          <p class="project__desc">日均受理 15 单，处理无法开机、蓝屏、频繁死机、屏幕与硬盘异常；用检测工具与替换法定位硬件问题，完成系统安装恢复、驱动匹配与数据备份迁移。</p>
+          <ul class="tags">
+            <li>硬件诊断</li><li>Windows</li><li>数据备份</li>
+          </ul>
+          <p class="project__result"><span aria-hidden="true">↳ </span>能独立完成常见故障的初判与处理</p>
+        </div>
+      </article>
+      
+      
+      
+      
+    </div>
+
+    <div class="section-foot" data-reveal>
+      <p>还有课程实训和自学项目，整理在简历的「项目与实训」里。</p>
+      <a class="link-arrow" href="resume.html#projects">全部项目与实训 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <span class="section-head__index">03</span>
+      <h2 class="section-head__title">技能与证书</h2>
+      <p class="section-head__desc">网络、系统、硬件三条线，加上把过程写清楚的能力。</p>
+    </header>
+
+    <div class="skills">
+      <div class="skills__main" data-reveal>
+        
+        <div class="skill" data-skill style="--w: 82%">
+          <div class="skill__top">
+            <span class="skill__name">网络设备配置</span>
+            <span class="skill__value mono">82%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="网络设备配置 熟练度 82%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">VLAN / Trunk / 静态路由 / NAT</p>
+        </div>
+        
+        <div class="skill" data-skill style="--w: 88%">
+          <div class="skill__top">
+            <span class="skill__name">Windows 系统维护</span>
+            <span class="skill__value mono">88%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="Windows 系统维护 熟练度 88%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">安装、驱动、分区、备份恢复</p>
+        </div>
+        
+        <div class="skill" data-skill style="--w: 86%">
+          <div class="skill__top">
+            <span class="skill__name">硬件故障诊断</span>
+            <span class="skill__value mono">86%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="硬件故障诊断 熟练度 86%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">拆装、替换法、故障初判</p>
+        </div>
+        
+        <div class="skill" data-skill style="--w: 75%">
+          <div class="skill__top">
+            <span class="skill__name">Linux 基础运维</span>
+            <span class="skill__value mono">75%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="Linux 基础运维 熟练度 75%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">openEuler / Ubuntu 常用命令</p>
+        </div>
+        
+        <div class="skill" data-skill style="--w: 88%">
+          <div class="skill__top">
+            <span class="skill__name">故障记录与文档</span>
+            <span class="skill__value mono">88%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="故障记录与文档 熟练度 88%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">巡检表、工单、操作说明</p>
+        </div>
+        
+        <div class="skill" data-skill style="--w: 84%">
+          <div class="skill__top">
+            <span class="skill__name">客户沟通</span>
+            <span class="skill__value mono">84%</span>
+          </div>
+          <div class="skill__track" role="img" aria-label="客户沟通 熟练度 84%">
+            <span class="skill__fill"></span>
+          </div>
+          <p class="skill__note">解释故障原因、方案与周期</p>
+        </div>
+        
+      </div>
+
+      <aside class="skills__side" data-reveal>
+        <h3 class="subhead">常用工具</h3>
+        <ul class="chips">
+          <li>华为 eNSP</li><li>Cisco Packet Tracer</li><li>Windows 10 / 11</li><li>Windows Server</li><li>openEuler</li><li>Ubuntu</li><li>PE 维护盘</li><li>WPS Office</li><li>Word / Excel</li><li>Photoshop</li>
+        </ul>
+
+        <div class="cert-card">
+          <h3 class="subhead">证书</h3>
+          <ul class="ticks">
+            <li>华为 HCIA-AI</li>
+            <li>华为 HCIA-openEuler</li>
+            <li>WPS 中级技能证书</li>
+            <li>驾驶证</li>
+          </ul>
+          <p class="cert-card__note">证书信息可提供原件扫描件。</p>
+        </div>
+
+        <a class="link-arrow" href="specialty.html">看完整的技能图谱 <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<nav class="pager" aria-label="页面导航">
+  <div class="container">
+    <a class="pager__link" href="resume.html">
+      <span class="pager__label">下一站 · 02</span>
+      <strong>个人简历</strong>
+      <span class="pager__arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</nav>
+  </main>
+
+  <footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer__cta" data-reveal>
+      <p class="eyebrow">OPEN TO OPPORTUNITIES</p>
+      <h2 class="footer__title">有岗位，或者<br>只想聊聊<span class="mark">设备与网络</span>？</h2>
+      <p class="footer__lede">目前寻找网络运维 / IT 技术支持方向的实习机会，也欢迎校内项目、设备维护与技术支持相关的合作。</p>
+      <div class="footer__actions">
+        <a class="btn btn--primary" href="mailto:1784012564@qq.com">1784012564@qq.com</a>
+        <a class="btn btn--ghost" href="register.html">留下联系方式</a>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__name">叶奎靖</p>
+        <p class="footer__role">网络运维 / IT 技术支持</p>
+        <p class="footer__status"><span class="pulse-dot" aria-hidden="true"></span>2028 届 · 可实习</p>
+      </div>
+
+      <nav class="footer__col" aria-label="页脚导航">
+        <h3>页面</h3>
+        <ul>
+          
+          <li><a href="index.html">首页</a></li>
+          
+          <li><a href="resume.html">个人简历</a></li>
+          
+          <li><a href="specialty.html">专长与爱好</a></li>
+          
+          <li><a href="gallery.html">风采展示</a></li>
+          
+          <li><a href="register.html">雇主注册</a></li>
+          
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3>联络</h3>
+        <ul>
+          <li><a href="mailto:1784012564@qq.com">1784012564@qq.com</a></li>
+          <li><a href="tel:+8615812775905">15812775905</a></li>
+          <li>中国 · 广州（天河）</li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--note">
+        <h3>关于本站</h3>
+        <p>本站使用 div + CSS 手工编写，由自建模板引擎生成页面；照片为示意插画，可替换为真实照片。</p>
+        <p class="footer__updated">最近更新：2026.12</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> 叶奎靖 · 个人求职网站</p>
+      <p class="footer__tech">HTML5 · CSS3 · 原生 JavaScript</p>
+      <button class="to-top" type="button" data-to-top>回到顶部 <span aria-hidden="true">↑</span></button>
+    </div>
+  </div>
+</footer>
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .skill__fill, .bar__fill { width: var(--w) !important; }
+    </style>
+  </noscript>
+  <script src="assets/js/main.js" defer></script>
+  
+</body>
+</html>

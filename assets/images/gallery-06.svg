@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="g6t g6d">
+  <title id="g6t">拆机清灰</title>
+  <desc id="g6d">俯视一台拆开后盖的笔记本，露出风扇、电池与主板，旁边放着螺丝刀、刷子和固态硬盘。</desc>
+  <defs>
+    <pattern id="g6-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#c9c1b1" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="g6-shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#35463f"/>
+      <stop offset="1" stop-color="#22322c"/>
+    </linearGradient>
+    <radialGradient id="g6-fan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2f4a42"/>
+      <stop offset="1" stop-color="#1a2b25"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="1200" fill="#e8e2d5"/>
+  <rect width="1200" height="1200" fill="url(#g6-grid)" opacity="0.7"/>
+  <ellipse cx="600" cy="930" rx="490" ry="90" fill="#c9c1b1" opacity="0.5"/>
+
+  <!-- 机身外壳 -->
+  <rect x="150" y="230" width="900" height="680" rx="26" fill="url(#g6-shell)"/>
+  <rect x="150" y="230" width="900" height="680" rx="26" fill="none" stroke="#4c635a" stroke-width="2"/>
+  <rect x="182" y="262" width="836" height="616" rx="14" fill="#1b2b25"/>
+
+  <!-- 主板区域 -->
+  <rect x="212" y="292" width="776" height="164" rx="6" fill="#254038"/>
+  <g fill="#1a2f28">
+    <rect x="238" y="316" width="90" height="46" rx="3"/>
+    <rect x="344" y="316" width="64" height="46" rx="3"/>
+    <rect x="424" y="316" width="120" height="46" rx="3"/>
+    <rect x="560" y="316" width="80" height="46" rx="3"/>
+    <rect x="656" y="316" width="140" height="46" rx="3"/>
+  </g>
+  <g fill="#5f7a71">
+    <rect x="252" y="330" width="48" height="5" rx="2.5"/>
+    <rect x="252" y="342" width="36" height="5" rx="2.5"/>
+    <rect x="358" y="330" width="36" height="5" rx="2.5"/>
+    <rect x="440" y="330" width="80" height="5" rx="2.5"/>
+    <rect x="440" y="342" width="60" height="5" rx="2.5"/>
+    <rect x="672" y="330" width="100" height="5" rx="2.5"/>
+    <rect x="672" y="342" width="72" height="5" rx="2.5"/>
+  </g>
+  <g fill="#0f1f1a">
+    <rect x="274" y="386" width="240" height="40" rx="4"/>
+    <rect x="534" y="386" width="180" height="40" rx="4"/>
+  </g>
+  <text x="290" y="412" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6f9386" letter-spacing="2">RAM 8G × 2</text>
+  <text x="548" y="412" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6f9386" letter-spacing="2">M.2 NVME</text>
+
+  <!-- 电池 -->
+  <rect x="212" y="520" width="380" height="330" rx="10" fill="#22332e"/>
+  <rect x="212" y="520" width="380" height="330" rx="10" fill="none" stroke="#3c554c" stroke-width="2"/>
+  <g fill="#2f4a42">
+    <rect x="240" y="552" width="320" height="12" rx="6"/>
+    <rect x="240" y="578" width="280" height="12" rx="6"/>
+    <rect x="240" y="604" width="310" height="12" rx="6"/>
+  </g>
+  <text x="240" y="720" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#6f9386" letter-spacing="3">BATTERY / 52Wh</text>
+  <g stroke="#3c554c" stroke-width="2">
+    <path d="M240 764h320M240 788h320M240 812h320"/>
+  </g>
+
+  <!-- 风扇 -->
+  <circle cx="812" cy="636" r="112" fill="#16261f"/>
+  <circle cx="812" cy="636" r="102" fill="url(#g6-fan)"/>
+  <g fill="#3c554c">
+    <path d="M812 636c-14-38 4-72 38-78 10 26 2 56-18 70z"/>
+    <path d="M812 636c30 26 34 64 6 86-20-20-24-50-14-74z"/>
+    <path d="M812 636c38-4 68 20 66 56-26 4-52-10-62-34z"/>
+    <path d="M812 636c-38-6-58-38-44-70 24 10 42 34 42 58z"/>
+    <path d="M812 636c-30 26-68 22-86-8 22-18 52-18 74-6z"/>
+    <path d="M812 636c4-40 32-64 66-54-2 26-22 48-46 54z"/>
+  </g>
+  <circle cx="812" cy="636" r="30" fill="#254038"/>
+  <circle cx="812" cy="636" r="9" fill="#0f1f1a"/>
+  <path d="M745 569a100 100 0 0 1 134 0" fill="none" stroke="#5f7a71" stroke-width="2" stroke-dasharray="5 7"/>
+
+  <!-- 热管与散热口 -->
+  <g fill="none" stroke="#b5764f" stroke-width="20" stroke-linecap="round">
+    <path d="M700 600C640 580 560 540 470 520"/>
+    <path d="M700 660c-70 14-160 16-230 8"/>
+    <path d="M410 520h-120"/>
+  </g>
+  <g fill="#0f1f1a">
+    <rect x="900" y="470" width="92" height="26" rx="4"/>
+    <rect x="900" y="506" width="92" height="26" rx="4"/>
+    <rect x="900" y="542" width="92" height="26" rx="4"/>
+  </g>
+
+  <!-- 扬声器 -->
+  <g fill="#1a2f28" stroke="#3c554c" stroke-width="2">
+    <circle cx="300" cy="912" r="46"/>
+    <circle cx="300" cy="912" r="22"/>
+    <circle cx="958" cy="912" r="46"/>
+    <circle cx="958" cy="912" r="22"/>
+  </g>
+
+  <!-- 螺丝 -->
+  <g fill="#8d97a0">
+    <circle cx="200" cy="286" r="9"/><circle cx="1000" cy="286" r="9"/>
+    <circle cx="200" cy="858" r="9"/><circle cx="1000" cy="858" r="9"/>
+  </g>
+  <g stroke="#5f6a70" stroke-width="2">
+    <path d="M195 286h10M995 286h10M195 858h10M995 858h10"/>
+  </g>
+
+  <!-- 灰尘 -->
+  <g fill="#d8d0bf" opacity="0.75">
+    <circle cx="690" cy="500" r="6"/><circle cx="672" cy="520" r="4"/>
+    <circle cx="710" cy="486" r="3"/><circle cx="930" cy="580" r="5"/>
+    <circle cx="950" cy="610" r="3"/><circle cx="740" cy="760" r="5"/>
+    <circle cx="700" cy="746" r="3"/>
+  </g>
+  <g fill="none" stroke="#d8d0bf" stroke-width="2" opacity="0.6">
+    <path d="M680 470c20-18 40-24 64-20M690 780c26 10 50 10 74-2"/>
+  </g>
+
+  <!-- 拆下来的 SSD 与内存 -->
+  <g transform="translate(150 980) rotate(-4)">
+    <rect x="0" y="0" width="290" height="86" rx="8" fill="#2d3d37"/>
+    <rect x="0" y="0" width="290" height="26" rx="8" fill="#24332e"/>
+    <g fill="#5f7a71">
+      <rect x="24" y="44" width="90" height="7" rx="3.5"/>
+      <rect x="24" y="60" width="140" height="7" rx="3.5"/>
+    </g>
+    <g fill="#e0a35e">
+      <rect x="232" y="40" width="38" height="9" rx="2"/>
+      <rect x="232" y="56" width="38" height="9" rx="2"/>
+    </g>
+  </g>
+  <g transform="translate(500 1030) rotate(3)">
+    <rect x="0" y="0" width="260" height="56" rx="5" fill="#1e463b"/>
+    <g fill="#0f241e">
+      <rect x="24" y="12" width="32" height="26" rx="2"/>
+      <rect x="66" y="12" width="32" height="26" rx="2"/>
+      <rect x="108" y="12" width="32" height="26" rx="2"/>
+      <rect x="150" y="12" width="32" height="26" rx="2"/>
+      <rect x="192" y="12" width="32" height="26" rx="2"/>
+    </g>
+    <rect x="0" y="44" width="260" height="5" fill="#e0a35e"/>
+  </g>
+
+  <!-- 螺丝刀与刷子 -->
+  <g transform="translate(1000 220) rotate(28)">
+    <rect x="0" y="0" width="200" height="26" rx="13" fill="#bf3f1b"/>
+    <rect x="200" y="9" width="80" height="8" rx="4" fill="#8d97a0"/>
+    <rect x="276" y="10" width="14" height="6" rx="2" fill="#5f6a70"/>
+    <g fill="#d9552e">
+      <rect x="24" y="7" width="12" height="12" rx="3"/>
+      <rect x="50" y="7" width="12" height="12" rx="3"/>
+      <rect x="76" y="7" width="12" height="12" rx="3"/>
+    </g>
+  </g>
+  <g transform="translate(940 960) rotate(-70)">
+    <rect x="0" y="0" width="150" height="20" rx="8" fill="#b5764f"/>
+    <path d="M150 4h70l16 6-16 6h-70z" fill="#3c554c"/>
+    <g stroke="#8a6a4f" stroke-width="2">
+      <path d="M20 4v12M36 4v12M52 4v12M68 4v12M84 4v12M100 4v12M116 4v12"/>
+    </g>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" fill="#6b7069" font-size="15" letter-spacing="3">
+    <text x="80" y="1160">TEARDOWN / 20:00</text>
+    <text x="1120" y="1160" text-anchor="end">FAN · THERMAL PASTE</text>
+  </g>
+  <rect x="80" y="1125" width="60" height="4" fill="#bf3f1b"/>
+</svg>

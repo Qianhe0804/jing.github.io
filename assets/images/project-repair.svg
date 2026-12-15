@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="t3 d3">
+  <title id="t3">售后故障诊断与系统维护示意图</title>
+  <desc id="d3">拆开的笔记本电脑、螺丝刀、固态硬盘与内存条，桌面为暖色背景。</desc>
+  <defs>
+    <linearGradient id="screen-c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123029"/>
+      <stop offset="1" stop-color="#0b1b17"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="#e7e2d6"/>
+  <circle cx="330" cy="420" r="235" fill="#dbd4c4"/>
+  <g stroke="#d3cbba" stroke-width="1">
+    <path d="M0 720h1200"/>
+  </g>
+
+  <!-- 笔记本屏幕 -->
+  <g>
+    <rect x="300" y="150" width="620" height="330" rx="14" fill="#1b2a26"/>
+    <rect x="318" y="168" width="584" height="282" rx="6" fill="url(#screen-c)"/>
+    <g fill="#5fd6b6">
+      <rect x="348" y="198" width="70" height="6" rx="3"/>
+      <rect x="348" y="216" width="140" height="6" rx="3" opacity="0.6"/>
+      <rect x="348" y="234" width="104" height="6" rx="3" opacity="0.35"/>
+    </g>
+    <g stroke="#2f5a4c" stroke-width="1.5">
+      <path d="M348 270h520M348 292h520M348 314h520"/>
+    </g>
+    <rect x="348" y="270" width="150" height="22" rx="3" fill="#14312a" stroke="#2f5a4c"/>
+    <rect x="510" y="270" width="90" height="22" rx="3" fill="#1e463b"/>
+    <rect x="348" y="330" width="250" height="8" rx="4" fill="#2f5a4c"/>
+    <rect x="348" y="352" width="180" height="8" rx="4" fill="#2f5a4c" opacity="0.65"/>
+    <circle cx="846" cy="212" r="20" fill="none" stroke="#bf3f1b" stroke-width="2.5"/>
+    <path d="M836 212h20M846 202v20" stroke="#bf3f1b" stroke-width="2.5"/>
+    <text x="600" y="432" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#7fa99a" letter-spacing="3">DIAGNOSTICS · PASS</text>
+  </g>
+
+  <!-- 键盘与机身 -->
+  <g>
+    <rect x="270" y="470" width="700" height="170" rx="12" fill="#22332e"/>
+    <rect x="288" y="486" width="664" height="112" rx="6" fill="#1a2a25"/>
+    <g stroke="#2f4a42" stroke-width="1.5">
+      <path d="M306 506h628M306 526h628M306 546h628M306 566h628"/>
+      <path d="M400 496v92M500 496v92M600 496v92M700 496v92M800 496v92"/>
+    </g>
+    <rect x="518" y="604" width="200" height="42" rx="5" fill="#2c403a"/>
+    <rect x="270" y="640" width="700" height="12" rx="6" fill="#16241f"/>
+    <circle cx="320" cy="650" r="5" fill="#0d1a16"/>
+    <circle cx="920" cy="650" r="5" fill="#0d1a16"/>
+  </g>
+
+  <!-- 固态硬盘 -->
+  <g transform="translate(110 700) rotate(-6)">
+    <rect x="0" y="0" width="230" height="64" rx="6" fill="#2d3d37"/>
+    <rect x="0" y="0" width="230" height="20" rx="6" fill="#24332e"/>
+    <g fill="#e0a35e">
+      <rect x="182" y="28" width="30" height="8" rx="2"/>
+      <rect x="182" y="42" width="30" height="8" rx="2"/>
+    </g>
+    <rect x="18" y="30" width="70" height="6" rx="3" fill="#5f7a71"/>
+    <rect x="18" y="42" width="110" height="6" rx="3" fill="#4b625a"/>
+    <circle cx="205" cy="50" r="3" fill="#5fd6b6"/>
+  </g>
+
+  <!-- 内存条 -->
+  <g transform="translate(370 738) rotate(4)">
+    <rect x="0" y="0" width="260" height="46" rx="4" fill="#1e463b"/>
+    <g fill="#0f241e">
+      <rect x="24" y="10" width="30" height="22" rx="2"/>
+      <rect x="62" y="10" width="30" height="22" rx="2"/>
+      <rect x="100" y="10" width="30" height="22" rx="2"/>
+      <rect x="138" y="10" width="30" height="22" rx="2"/>
+      <rect x="176" y="10" width="30" height="22" rx="2"/>
+    </g>
+    <g fill="#e0a35e">
+      <rect x="0" y="36" width="260" height="4"/>
+    </g>
+  </g>
+
+  <!-- 螺丝刀 -->
+  <g transform="translate(880 520) rotate(18)">
+    <rect x="0" y="0" width="54" height="150" rx="26" fill="#bf3f1b"/>
+    <rect x="20" y="-70" width="14" height="80" rx="4" fill="#8d97a0"/>
+    <rect x="16" y="-88" width="22" height="20" rx="3" fill="#6f7a83"/>
+    <g fill="#d9552e">
+      <rect x="10" y="28" width="34" height="5" rx="2.5"/>
+      <rect x="10" y="42" width="34" height="5" rx="2.5"/>
+      <rect x="10" y="56" width="34" height="5" rx="2.5"/>
+    </g>
+  </g>
+
+  <!-- 螺丝 -->
+  <g fill="#8d97a0">
+    <circle cx="890" cy="760" r="9"/>
+    <circle cx="930" cy="790" r="7"/>
+    <circle cx="860" cy="795" r="6"/>
+  </g>
+  <g stroke="#6f7a83" stroke-width="2">
+    <path d="M885 760h10M926 790h8M856 795h8"/>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" fill="#6b7069" font-size="15" letter-spacing="3">
+    <text x="90" y="110">MAINTENANCE / TEARDOWN</text>
+    <text x="1110" y="840" text-anchor="end">SSD · RAM · CLEAN</text>
+  </g>
+  <rect x="90" y="80" width="60" height="4" fill="#bf3f1b"/>
+</svg>

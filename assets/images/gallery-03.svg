@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="g3t g3d">
+  <title id="g3t">组网实训</title>
+  <desc id="g3d">教室投影屏上显示着 VLAN 与路由拓扑，下方是讲台和成排的课桌。</desc>
+  <defs>
+    <linearGradient id="g3-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe9dd"/>
+      <stop offset="1" stop-color="#e4ddce"/>
+    </linearGradient>
+    <linearGradient id="g3-beam" x1="0.9" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fff6e2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff6e2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#g3-wall)"/>
+
+  <!-- 投影光 -->
+  <polygon points="1130,0 1200,0 900,660 700,660" fill="url(#g3-beam)"/>
+
+  <!-- 投影幕 -->
+  <rect x="180" y="150" width="840" height="480" rx="6" fill="#1c2a26"/>
+  <rect x="196" y="166" width="808" height="448" rx="3" fill="#f8f5ec"/>
+  <rect x="196" y="166" width="808" height="34" fill="#efe9db"/>
+  <text x="216" y="189" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#8a8171" letter-spacing="2">LAB 302 / PACKET TRACER</text>
+  <circle cx="972" cy="183" r="5" fill="#bf3f1b"/>
+
+  <!-- 拓扑图 -->
+  <g fill="none" stroke="#0d6b5a" stroke-width="3">
+    <path d="M600 266v52"/>
+    <path d="M600 424v40h-200v18"/>
+    <path d="M600 424v40h200v18"/>
+    <path d="M600 424v58"/>
+  </g>
+  <g fill="#0d6b5a">
+    <circle cx="600" cy="266" r="4"/>
+    <circle cx="600" cy="464" r="4"/>
+    <circle cx="400" cy="482" r="4"/>
+    <circle cx="800" cy="482" r="4"/>
+    <circle cx="600" cy="482" r="4"/>
+  </g>
+  <path d="M600 318v52" fill="none" stroke="#bf3f1b" stroke-width="3" stroke-dasharray="7 7"/>
+  <text x="612" y="366" font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#bf3f1b" letter-spacing="1">TRUNK</text>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1">
+    <g>
+      <rect x="530" y="212" width="140" height="56" rx="6" fill="#fbf8f0" stroke="#14312a" stroke-width="2"/>
+      <text x="600" y="237" text-anchor="middle" fill="#14312a">R1</text>
+      <text x="600" y="255" text-anchor="middle" font-size="9" fill="#6b7069">NAT / DHCP</text>
+    </g>
+    <g>
+      <rect x="520" y="370" width="160" height="56" rx="6" fill="#14312a"/>
+      <text x="600" y="395" text-anchor="middle" fill="#9fe3cc">SW1</text>
+      <text x="600" y="413" text-anchor="middle" font-size="9" fill="#6f9386">VLAN 10 / 20</text>
+    </g>
+    <g>
+      <rect x="330" y="482" width="140" height="52" rx="6" fill="#fbf8f0" stroke="#14312a" stroke-width="2"/>
+      <text x="400" y="506" text-anchor="middle" fill="#14312a">PC1</text>
+      <text x="400" y="523" text-anchor="middle" font-size="9" fill="#6b7069">VLAN 10</text>
+    </g>
+    <g>
+      <rect x="730" y="482" width="140" height="52" rx="6" fill="#fbf8f0" stroke="#14312a" stroke-width="2"/>
+      <text x="800" y="506" text-anchor="middle" fill="#14312a">PC2</text>
+      <text x="800" y="523" text-anchor="middle" font-size="9" fill="#6b7069">VLAN 20</text>
+    </g>
+    <g>
+      <rect x="530" y="482" width="140" height="52" rx="6" fill="#fbf8f0" stroke="#14312a" stroke-width="2"/>
+      <text x="600" y="506" text-anchor="middle" fill="#14312a">SRV</text>
+      <text x="600" y="523" text-anchor="middle" font-size="9" fill="#6b7069">DNS / DHCP</text>
+    </g>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#a09883" letter-spacing="1">
+    <text x="216" y="588">ping 192.168.10.1 → 4/4 received</text>
+    <text x="912" y="588" text-anchor="end">00:04:12</text>
+  </g>
+
+  <!-- 幕布下沿 -->
+  <rect x="180" y="630" width="840" height="10" rx="4" fill="#16241f"/>
+  <rect x="420" y="640" width="360" height="8" rx="4" fill="#2d3d37"/>
+
+  <!-- 讲台 -->
+  <g>
+    <rect x="430" y="760" width="340" height="150" rx="4" fill="#cdbfa7"/>
+    <rect x="430" y="760" width="340" height="16" fill="#b9aa90"/>
+    <g transform="translate(520 700)">
+      <rect x="0" y="0" width="160" height="64" rx="4" fill="#22332e"/>
+      <rect x="0" y="52" width="160" height="12" rx="3" fill="#16241f"/>
+      <rect x="16" y="12" width="128" height="36" rx="2" fill="#123029"/>
+      <rect x="28" y="22" width="50" height="4" rx="2" fill="#5fd6b6"/>
+      <rect x="28" y="32" width="76" height="4" rx="2" fill="#2f5a4c"/>
+    </g>
+  </g>
+
+  <!-- 课桌排 -->
+  <g fill="#d6cbb8" stroke="#c2b6a0" stroke-width="2">
+    <path d="M60 880h1080v26H60z"/>
+    <path d="M90 906h60v34H90zM330 906h60v34H330zM570 906h60v34H570zM810 906h60v34H810zM1050 906h60v34H1050z"/>
+    <path d="M30 1010h1140v26H30z"/>
+    <path d="M70 1036h64v44H70zM350 1036h64v44H350zM630 1036h64v44H630zM910 1036h64v44H910z"/>
+  </g>
+  <g fill="#b9ad98">
+    <rect x="150" y="930" width="60" height="56" rx="4"/>
+    <rect x="390" y="930" width="60" height="56" rx="4"/>
+    <rect x="630" y="930" width="60" height="56" rx="4"/>
+    <rect x="870" y="930" width="60" height="56" rx="4"/>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" fill="#6b7069" font-size="15" letter-spacing="3">
+    <text x="80" y="1120">LAB 302 / TOPOLOGY</text>
+    <text x="1120" y="1120" text-anchor="end">10:30</text>
+  </g>
+  <rect x="80" y="1080" width="60" height="4" fill="#bf3f1b"/>
+</svg>

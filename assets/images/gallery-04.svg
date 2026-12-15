@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="g4t g4d">
+  <title id="g4t">海边落日</title>
+  <desc id="g4d">黄昏的海边，太阳落在海平线上，海面泛着金色的光，沙滩上站着一个小小的身影，脚印一路延伸到水边。</desc>
+  <defs>
+    <linearGradient id="g4-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe6ca"/>
+      <stop offset="0.45" stop-color="#f5c3a3"/>
+      <stop offset="0.75" stop-color="#e79a82"/>
+      <stop offset="1" stop-color="#cf7d6b"/>
+    </linearGradient>
+    <linearGradient id="g4-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7b938b"/>
+      <stop offset="0.22" stop-color="#4d6f6e"/>
+      <stop offset="0.6" stop-color="#2a4c4f"/>
+      <stop offset="1" stop-color="#163337"/>
+    </linearGradient>
+    <linearGradient id="g4-sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9b49a"/>
+      <stop offset="0.35" stop-color="#bda48a"/>
+      <stop offset="1" stop-color="#9c846c"/>
+    </linearGradient>
+    <radialGradient id="g4-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6df"/>
+      <stop offset="0.55" stop-color="#fde6bf" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fde6bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g4-reflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe1b3" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffd9a3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#g4-sky)"/>
+
+  <!-- 太阳与云 -->
+  <circle cx="748" cy="700" r="250" fill="url(#g4-sun)"/>
+  <circle cx="748" cy="700" r="96" fill="#fef0d3"/>
+  <g fill="#fff3de" opacity="0.4">
+    <ellipse cx="240" cy="290" rx="210" ry="18"/>
+    <ellipse cx="430" cy="360" rx="140" ry="13"/>
+    <ellipse cx="980" cy="250" rx="160" ry="14"/>
+    <ellipse cx="1020" cy="430" rx="120" ry="10"/>
+  </g>
+
+  <!-- 海鸟 -->
+  <g fill="none" stroke="#5b4540" stroke-width="3" stroke-linecap="round" opacity="0.5">
+    <path d="M330 300c8-8 16-8 24 0M356 300c8-8 16-8 24 0"/>
+    <path d="M430 250c6-6 12-6 18 0M448 250c6-6 12-6 18 0"/>
+    <path d="M260 470c7-7 14-7 21 0M281 470c7-7 14-7 21 0"/>
+  </g>
+
+  <!-- 远处岬角 -->
+  <path d="M0 782c60-4 120-44 190-64 52-15 96 6 128 34 22 20 36 24 56 26V812H0z" fill="#4a4f49" opacity="0.55"/>
+
+  <!-- 海面 -->
+  <rect x="0" y="780" width="1200" height="360" fill="url(#g4-sea)"/>
+  <path d="M0 780h1200" stroke="#f0c49d" stroke-width="2" opacity="0.55"/>
+
+  <!-- 阳光在海面的反光 -->
+  <g fill="url(#g4-reflect)">
+    <path d="M690 786h116l28 30H662z"/>
+    <path d="M648 826h200l38 38H610z"/>
+    <path d="M596 876h304l46 44H550z"/>
+    <path d="M540 932h416l58 50H482z"/>
+  </g>
+  <g fill="#ffe6bd" opacity="0.5">
+    <rect x="700" y="800" width="96" height="5" rx="2.5"/>
+    <rect x="664" y="840" width="168" height="4" rx="2"/>
+    <rect x="620" y="890" width="256" height="4" rx="2"/>
+    <rect x="566" y="950" width="364" height="3" rx="1.5"/>
+    <rect x="500" y="1020" width="496" height="3" rx="1.5"/>
+    <rect x="430" y="1082" width="636" height="2.5" rx="1.25"/>
+  </g>
+
+  <!-- 波纹 -->
+  <g fill="none" stroke="#a9c0b4" stroke-width="2" opacity="0.24">
+    <path d="M80 850h230M60 900h170M860 860h250M910 916h210M180 980h300M760 1000h280M100 1050h220"/>
+  </g>
+
+  <!-- 沙滩与浪花 -->
+  <path d="M0 1116c150-18 290-8 430 6 150 15 300 12 430-4 120-15 230-18 340-8v390H0z" fill="url(#g4-sand)"/>
+  <path d="M0 1114c150-16 290-6 430 8 150 15 300 12 430-4 120-15 230-16 340-6v22c-110-10-220-8-340 7-130 16-280 19-430 4-140-14-280-24-430-8z" fill="#f6e5cc" opacity="0.6"/>
+  <path d="M0 1132c150-16 290-6 430 8 150 15 300 12 430-4 120-15 230-16 340-6" fill="none" stroke="#fff2df" stroke-width="3" opacity="0.75"/>
+  <path d="M0 1146c170-14 300 2 450 12 170 11 320 4 420-8 110-13 220-12 330-2" fill="none" stroke="#fff2df" stroke-width="2" opacity="0.3"/>
+
+  <!-- 湿润的沙面反光 -->
+  <path d="M0 1156c180-8 320 12 470 18 160 7 300-2 400-14 120-14 220-12 330-4v90c-120-12-230-14-350 2-130 17-280 22-430 8-150-14-280-26-420-18z" fill="#d8c3a8" opacity="0.45"/>
+
+  <!-- 站在海边的人 -->
+  <g fill="#1a2522">
+    <circle cx="602" cy="1002" r="11"/>
+    <path d="M589 1019c-9 7-13 19-13 34l-3 36h15l4-30 4 30h15l-3-37c0-16-6-27-15-33z"/>
+    <path d="M586 1030c-7 6-10 16-10 26l-2 24 6 1 5-22z" opacity="0.8"/>
+    <path d="M616 1030c7 6 10 16 10 26l2 24-6 1-5-22z" opacity="0.8"/>
+  </g>
+  <ellipse cx="600" cy="1092" rx="26" ry="5" fill="#0f1f1b" opacity="0.3"/>
+  <rect x="600" y="1094" width="3" height="44" fill="#f6d7ae" opacity="0.35"/>
+
+  <!-- 脚印 -->
+  <g fill="#8f7a63" opacity="0.55">
+    <ellipse cx="548" cy="1380" rx="19" ry="8" transform="rotate(-18 548 1380)"/>
+    <ellipse cx="614" cy="1334" rx="18" ry="7" transform="rotate(-8 614 1334)"/>
+    <ellipse cx="560" cy="1288" rx="17" ry="7" transform="rotate(-16 560 1288)"/>
+    <ellipse cx="614" cy="1246" rx="16" ry="6" transform="rotate(-6 614 1246)"/>
+    <ellipse cx="570" cy="1206" rx="15" ry="6" transform="rotate(-14 570 1206)"/>
+    <ellipse cx="610" cy="1172" rx="13" ry="5" transform="rotate(-6 610 1172)"/>
+    <ellipse cx="578" cy="1144" rx="11" ry="4" transform="rotate(-12 578 1144)"/>
+  </g>
+
+  <!-- 前景海草 -->
+  <g fill="#26352c">
+    <path d="M0 1500v-92c28-6 52-30 74-28 20 2 26 24 22 44-4 18-4 34 2 48 16-20 34-24 50-14 18 12 18 34 10 50 26-4 40 8 46 26 6 20-4 38-20 50H0z" opacity="0.9"/>
+    <path d="M1200 1500v-104c-26-4-48-24-68-20-18 4-22 28-16 46 6 18 4 34-4 46-14-16-30-18-44-8-16 12-16 30-8 46-22-2-36 12-40 30-4 18 6 34 20 44h160z" opacity="0.85"/>
+  </g>
+  <g stroke="#37483c" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <path d="M64 1434v52M88 1444v44M110 1432v56M1132 1440v48M1108 1430v54M1086 1444v44"/>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" fill="#2b2a25" letter-spacing="3">
+    <text x="80" y="1400" font-size="18">SEASIDE / 17:50</text>
+    <text x="80" y="1432" font-size="12" fill="#5c5548">NANSHA · GUANGZHOU</text>
+  </g>
+  <rect x="80" y="1360" width="60" height="4" fill="#bf3f1b"/>
+</svg>
